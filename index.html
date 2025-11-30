@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container"> 
+        <div class="content-wrapper">
+            
+            <h1 class = "page-title">Interactive To-Do List</h1>
+
+            <form id="task-form">
+                <label for="task-name" class="form-label">Task Name</label>
+                <input type="text" id="task-name" class="input-field" placeholder="Enter task name">
+            
+                <label for="task-desc" class="form-label">Task Description</label>
+                <textarea id="task-desc" rows="2" class="input-field" placeholder="Enter task description"></textarea>
+           
+                 <button type="button" id="add-task-btn">Add Task</button>
+            </form>
+
+            <table id = "task-table">
+                <thead>
+                    <tr>
+                        <th>Item No.</th>
+                        <th>Task Name</th>
+                        <th>Task Description</th>
+                        <th>Action</th>
+                     </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+                
+            </table>
+        </div>
+    </div>
+</body>
